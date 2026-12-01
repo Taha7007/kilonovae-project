@@ -1,0 +1,6 @@
+# Star-formation epochs of one galaxy, in chronological order (copy to e.g. milky_way.csv).
+# t_start_gyr, t_end_gyr : epoch boundaries in cosmic time [Gyr], covering 0.02-13.6 Gyr
+# luminosity_lsun        : K-band luminosity of the galaxy during the epoch [L_sun]
+# Source: <reference for this table>
+# Example row:  0.0,2.0,1.0e10
+t_start_gyr,t_end_gyr,luminosity_lsun

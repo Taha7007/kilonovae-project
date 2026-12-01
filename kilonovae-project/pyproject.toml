@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kilonova-modelling"
+version = "1.0.0"
+description = "Multi-shell kilonova light-curve toy model (Metzger 2019) with magnetar heating and a galactic r-process budget"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Taha Sham" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.10",
+    "matplotlib>=3.6",
+    "pandas>=2.0",
+    "astropy>=5.0",
+]
+keywords = ["kilonova", "neutron star merger", "r-process", "magnetar", "astrophysics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+"Source code" = "https://github.com/Taha7007/kilonovae-project"
+"Reference model (Metzger 2019)" = "https://doi.org/10.1007/s41114-019-0024-0"
+
+[tool.setuptools]
+packages = ["kilonova"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "kilonova"]
+addopts = "-ra --doctest-modules"
+filterwarnings = [
+    # astropy warns while bracketing z_at_value near the edges of the search range
+    "ignore:fval is not bracketed:astropy.utils.exceptions.AstropyUserWarning",
+]

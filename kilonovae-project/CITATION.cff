@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with Metzger (2019), on which the model is based."
+title: "Kilonova light-curve modelling and galactic r-process enrichment"
+abstract: >-
+  Python implementation of the multi-shell kilonova toy model of Metzger (2019)
+  with r-process and millisecond-magnetar heating, grey-opacity and population
+  studies, comparison with AT2017gfo, and an estimate of the r-process mass
+  contributed by binary-neutron-star mergers to five galaxies. Code accompanying
+  the final-year dissertation "Kilonovae Modelling and Applications"
+  (PH32048, University of Bath).
+type: software
+authors:
+  - family-names: Sham
+    given-names: Taha
+    affiliation: "Department of Physics, University of Bath"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/Taha7007/kilonovae-project"
+keywords:
+  - kilonova
+  - neutron star merger
+  - r-process nucleosynthesis
+  - magnetar
+  - light curves
+references:
+  - type: article
+    authors:
+      - family-names: Metzger
+        given-names: Brian D.
+    title: "Kilonovae"
+    journal: "Living Reviews in Relativity"
+    volume: 23
+    issue: 1
+    year: 2020
+    doi: 10.1007/s41114-019-0024-0
